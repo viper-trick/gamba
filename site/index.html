@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>גמבה</title>
+<meta name="description" content="גמבה. פשוט גמבה.">
+<meta name="theme-color" content="#fbe9d0">
+<link rel="icon" href="gamba.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{display:grid;place-items:center;overflow:hidden;
+background:radial-gradient(circle at 50% 42%,#fff8ec 0,#fbe9d0 55%,#f3d3a9 100%)}
+main{display:grid;place-items:center}
+img{width:min(78vw,78vh);width:min(78vw,78svh);height:auto;aspect-ratio:1;
+transform-origin:50% 90%;animation:sway 5s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+@media (prefers-reduced-motion:reduce){img{animation:none}}
+</style>
+</head>
+<body><main><img src="gamba.svg" alt="גמבה" width="600" height="600"></main></body>
+</html>
